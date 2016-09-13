@@ -17,11 +17,11 @@ Why Python?
 
 Syntax  
 Built in Functions  
-If/Else
-For loop
-While loop
-Defining a function.
-Comments
+If/Else  
+For loop  
+While loop  
+Defining a function.  
+Comments  
 
 ###CODE HS EXERCISES
 Turtle graphics, dip their toes in and play with the new syntax while remembering old techniques.
